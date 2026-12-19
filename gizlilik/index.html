@@ -19,13 +19,20 @@
   th { color:var(--muted); font-weight:600; }
   a { color:var(--accent); }
   .box { background:#E2E8D3; border-radius:12px; padding:12px 14px; }
+  article { position:relative; z-index:0; }
+  .lh-logo { display:block; width:96px; height:auto; margin:0 0 12px; }
+  .lh-wm { position:absolute; z-index:-1; top:50%; left:50%; width:72%; max-width:520px; transform:translate(-50%,-50%); opacity:.06; pointer-events:none; user-select:none; }
+  .lh-ft { margin-top:28px; padding-top:10px; border-top:1px solid var(--border); font-size:12px; line-height:1.5; color:var(--muted); }
 </style>
 </head>
 <body>
 <main>
 <article>
+<img class="lh-wm" src="../img/wilusa-yatay.png" alt="" aria-hidden="true">
+<img class="lh-logo" src="../img/wilusa-yatay.png" alt="" aria-hidden="true">
+
 <h1>Gizlilik Politikası</h1>
-<p class="muted">Stüdyo Eleven mobil uygulaması · Son güncelleme: 13 Aralık 2026</p>
+<p class="muted">Stüdyo Eleven mobil uygulaması · Son güncelleme: 19 Aralık 2026</p>
 
 <p>Bu politika, Stüdyo Eleven uygulamasının (“Uygulama”) hangi kişisel verileri hangi amaçla işlediğini, nerede sakladığını ve haklarınızı 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında açıklar.</p>
 
@@ -33,39 +40,63 @@
 <p><strong>Melike Nazlı Ahı – Stüdyo Eleven</strong> (şahıs işletmesi)<br>
 Adres: Liman Mah. 31. Sokak No: 4, Liman Palace Daire Z2-22, Konyaaltı / Antalya<br>
 E-posta: <a href="mailto:studyonbir@gmail.com">studyonbir@gmail.com</a></p>
-<p>Uygulamayı Stüdyo Eleven ekibi (yönetici, eğitmen, diyetisyen ve resepsiyon) stüdyo işlerini yürütmek için, stüdyo üyeleri (müşteriler) ise kendi programlarını, ödeme takiplerini ve beslenme planlarını görmek için kullanır. Üye olarak kaydolan kişi, stüdyo yöneticisi onaylayana kadar hiçbir stüdyo verisi göremez. Onaylandıktan sonra yalnızca kendi bilgilerini görür; diğer üyelerin bilgilerine, ödemelere ve stüdyonun mali kayıtlarına erişemez.</p>
+<p>Uygulamayı Stüdyo Eleven ekibi (yönetici, eğitmen, diyetisyen ve resepsiyon) stüdyo işlerini yürütmek için, stüdyo üyeleri (müşteriler) ise kendi programlarını, ödeme takiplerini ve ölçümlerini görmek için kullanır. Üyeler uygulamaya yalnız kendileri kaydolur; stüdyo ekibi üye adına hesap açmaz. Üye olarak kaydolan kişi, stüdyo yöneticisi onaylayana kadar hiçbir stüdyo verisi göremez. Onaylandıktan sonra yalnızca kendi bilgilerini görür; diğer üyelerin bilgilerine, ödemelere ve stüdyonun mali kayıtlarına erişemez.</p>
 
 <h2>2. İşlenen veriler ve amaçları</h2>
 <table>
   <tr><th>Veri</th><th>Kimin</th><th>Amaç</th></tr>
   <tr><td>Ad soyad, e-posta, telefon</td><td>Ekip ve üyeler</td><td>Giriş, ders ve görüşme planlama, ödeme hatırlatma, iletişim</td></tr>
+  <tr><td>Sağlık verisine erişim kaydı (kim, ne zaman)</td><td>Ekip ve üyeler</td><td>Veri güvenliği; yalnız stüdyo yöneticisi görür, en çok 2 yıl saklanır</td></tr>
+  <tr><td>IP adresi, cihaz ve sürüm bilgisi, istek kayıtları</td><td>Ekip ve üyeler</td><td>Hizmetin güvenliği ve hataların giderilmesi</td></tr>
+  <tr><td>Destek mesajları ve mağaza yorumları</td><td>Yazan kişi</td><td>Cevap vermek</td></tr>
   <tr><td>Hesap ve onay kaydı (giriş e-postası, kayıt ve onay zamanı, onaylanan metnin sürümü)</td><td>Ekip ve üyeler</td><td>Hesap yönetimi; aydınlatma ve açık rıza onayının kanıtı</td></tr>
+  <tr><td>Fotoğraf ve video paylaşım izni (veriliş/geri alınış zamanı, metin sürümü)</td><td>Üyeler</td><td>İsteğe bağlı paylaşım izninin kaydı ve kanıtı</td></tr>
   <tr><td>Doğum tarihi, cinsiyet (isteğe bağlı)</td><td>Üyeler</td><td>Üye kaydı</td></tr>
-  <tr><td>Sağlık notları (ör. sakatlık, ameliyat)</td><td>Üyeler</td><td>Dersin güvenli yürütülmesi</td></tr>
+  <tr><td>Sağlık notları (ör. sakatlık, ameliyat)</td><td>Üyeler</td><td>Dersin ve diyetisyen görüşmesinin güvenli yürütülmesi</td></tr>
   <tr><td>Vücut ölçümleri (kilo, yağ oranı, çevre ölçüleri)</td><td>Üyeler</td><td>Gelişim takibi</td></tr>
-  <tr><td>Beslenme planları ve görüşme notları</td><td>Üyeler</td><td>Beslenme danışmanlığı</td></tr>
-  <tr><td>Paket, ders, katılım ve ödeme kayıtları</td><td>Üyeler</td><td>Paket ve ders takibi, borç ve tahsilat</td></tr>
+  <tr><td>Paket, ders, katılım, diyetisyen randevusu ve ödeme kayıtları</td><td>Üyeler</td><td>Paket, ders ve randevu takibi, borç ve tahsilat</td></tr>
   <tr><td>Ders sayısı ve hakediş bilgisi</td><td>Ekip</td><td>Eğitmen ve diyetisyen ücret hesabı</td></tr>
-  <tr><td>Postür fotoğrafları</td><td>Üyeler</td><td>Gelişim takibi. Fotoğraflar yalnızca çekildiği cihazda saklanır, sunucuya gönderilmez.</td></tr>
   <tr><td>Uygulama hata kaydı (hata türü, koddaki yeri, telefon sistemi, uygulama sürümü, zamanı)</td><td>Giriş yapmış kullanıcılar; kayıtta kişi bilgisi tutulmaz</td><td>Çökme ve hataları bulup düzeltmek</td></tr>
 </table>
 <p>Uygulamada beklenmeyen bir hata olursa kısa bir hata kaydı kendi veritabanımıza gönderilir. Kayıtta ad, e-posta, stüdyo, cihaz kimliği ve hata mesajının metni bulunmaz. Kayıtlar 30 günden sonra, yeni bir kayıt geldiğinde silinir.</p>
-<p>Sağlık notları, ölçümler ve beslenme bilgileri KVKK’ya göre özel nitelikli kişisel veridir ve yalnızca üyenin <strong>açık rızasıyla</strong> işlenir; rıza, kayıt sırasında ayrı bir onay kutusuyla verilir (stüdyo ekibi kaydı kendisi açarsa üye kaydında ayrıca işaretlenir). Onayın tarihi ve metnin sürümü kayıt altında tutulur. Metinler uygulamada kayıt ekranından, ayrıca burada okunabilir: <a href="../aydinlatma/">Aydınlatma metni</a> · <a href="../riza/">Açık rıza metni</a>. Rızanızı dilediğiniz zaman aşağıdaki e-posta adresine yazarak geri alabilirsiniz.</p>
-<p>Uygulamada reklam, reklam kimliği, konum takibi ya da üçüncü taraf analiz aracı <strong>yoktur</strong>. Veriler satılmaz ve pazarlama için kullanılmaz.</p>
+<p>Sağlık notları ve ölçümler KVKK’ya göre özel nitelikli kişisel veridir ve yalnızca üyenin <strong>açık rızasıyla</strong> işlenir; rıza, kayıt sırasında ayrı bir onay kutusuyla verilir. Rızayı yalnız üye kendisi verir; stüdyo ekibi sizin adınıza rıza işaretleyemez. Onayın tarihi ve metnin sürümü kayıt altında tutulur. Metinler uygulamada kayıt ekranından, ayrıca burada okunabilir: <a href="../aydinlatma/">Aydınlatma metni</a> · <a href="../riza/">Açık rıza metni</a>. Rızanızı dilediğiniz zaman uygulamada <em>Profil › Sağlık verisi rızamı geri çek</em> ile ya da aşağıdaki e-posta adresine yazarak geri alabilirsiniz; bu durumda sağlık kayıtlarınız silinir.</p>
+<p><strong>Fotoğraf ve video paylaşımı (isteğe bağlı)</strong></p>
+<p>Stüdyo Eleven, derslerde ve stüdyoda çektiği fotoğraf ve videoları stüdyonun sosyal medya hesaplarında (Instagram, Facebook, TikTok, YouTube, Google İşletme Profili gibi) ve internet sitesinde paylaşabilir. Sizi tanınabilecek biçimde paylaşmak için ayrı ve isteğe bağlı açık rızanızı alırız. Bu kutu kayıt ekranında işaretsiz gelir, sağlık rızasından ayrıdır ve üyeliğin şartı değildir. Uygulama fotoğraf ya da video toplamaz, yalnız izninizi, verdiğiniz ve geri aldığınız zamanı ve metnin sürümünü kaydeder. Çekimi ve paylaşımı stüdyo kendisi yapar; yöneticiler ve eğitmenler üye listesinde izninizin açık olup olmadığını görür.</p>
+<p>Bu platformların sunucuları yurt dışındadır ve paylaşılan içerik herkese açık olur, başkaları tarafından kopyalanabilir. Bu yüzden yurt dışına aktarım da açık rızanıza dayanır.</p>
+<p>İzninizi uygulamada <em>Profil › Fotoğraf ve video iznimi geri al</em> ile istediğiniz zaman geri alabilirsiniz. Geri aldığınızda yeni paylaşım yapılmaz ve stüdyonun kendi hesaplarındaki paylaşımlarınız 30 gün içinde kaldırılır. Başkalarının kopyaladığı içerik stüdyonun kontrolünde değildir. İzin vermezseniz sizi çekimlerde göstermeyiz; yanlışlıkla görünürseniz yüzünüzü kapatırız ya da o görüntüyü paylaşmayız.</p>
+<p>Uygulamada reklam, reklam kimliği, konum takibi ya da üçüncü taraf analiz aracı <strong>yoktur</strong>. Veriler satılmaz; açık rızanızla paylaşılan fotoğraf ve videolar dışında pazarlama için kullanılmaz.</p>
 
 <h2>3. Hukuki sebep</h2>
-<p>Üyelik sözleşmesinin kurulması ve ifası (KVKK m.5/2-c), veri sorumlusunun meşru menfaati (m.5/2-f), hukuki yükümlülükler (m.5/2-ç) ve özel nitelikli veriler için açık rıza (m.6).</p>
+<p>Üyelik sözleşmesinin kurulması ve ifası (KVKK m.5/2-c), veri sorumlusunun meşru menfaati (m.5/2-f), hukuki yükümlülükler (m.5/2-ç) ve özel nitelikli veriler için açık rıza (m.6). Fotoğraf ve videoların paylaşılması ve bunun için yurt dışındaki platformlara yüklenmesi: açık rızanız (m.5/1 ve m.9).</p>
+<p>“Kaydım kalsın” seçeneği: açık rızanız (m.5/1). Üyeliğiniz bittikten sonra kaydınızın saklanmasını isterseniz, bu seçeneği açtığınızda verdiğiniz açık rızaya dayanarak adınız, iletişim bilgileriniz ile paket, ders ve ödeme geçmişiniz üyeliğiniz bittikten sonra 5 yıl (hiç paketiniz, ders ya da randevu kaydınız, grup dersi kaydınız veya ödemeniz olmadıysa kaydınızın oluşturulduğu ya da uygulamaya son girdiğiniz tarihten, hangisi daha geçse, itibaren 5 yıl) saklanır; rızanızı istediğiniz zaman geri alabilirsiniz.</p>
 
 <h2>4. Saklama ve aktarım</h2>
-<p>Veriler, şifreli bağlantı (HTTPS) üzerinden <strong>Supabase</strong> veritabanında, Avrupa Birliği’nde (Frankfurt, Almanya) saklanır. Veritabanında her kayıt yalnızca ilgili stüdyonun yetkili ekibine açıktır; mali bilgiler (kasa, hakediş) yalnızca yönetici ve diyetisyen tarafından görülebilir (değiştirme yetkisi yöneticidedir); eğitmenler ve resepsiyon görmez, müşteriler yalnızca kendi bilgilerini görür. Uygulama güncellemeleri Expo (EAS) üzerinden dağıtılır; bu hizmet kişisel veri içermez.</p>
-<p>Supabase, verileri yalnızca hizmeti sağlamak için işleyen bir altyapı sağlayıcısıdır (veri işleyen). Yurt dışına aktarım KVKK m.9 kapsamında yapılır.</p>
-<p>Veriler üyelik süresince ve sonrasında yasal saklama süreleri boyunca saklanır (fatura ve muhasebe kayıtları Vergi Usul Kanunu ve Türk Ticaret Kanunu gereği 10 yıl), süre dolunca silinir ya da anonim hâle getirilir.</p>
+<p>Veriler şifreli bağlantıyla (HTTPS) iletilir ve <strong>Supabase</strong> veritabanında, Avrupa Birliği’nde (Frankfurt, Almanya) saklanır. Veritabanında her kayıt yalnızca ilgili stüdyonun yetkili ekibine açıktır.</p>
+<p>Stüdyo ekibi: yalnızca görev alanıyla sınırlı olarak. Stüdyonun yöneticileri, stüdyonun iki ortağıdır: biri pilates eğitmeni, diğeri diyetisyen. Yöneticiler, ödeme ve borç bilgileriniz ile sağlık notlarınız ve ölçümleriniz dahil bütün kayıtlarınızı görür ve düzenleyebilir. Eğitmenler üyelerin ad ve iletişim bilgileri ile üye kayıtlarını ve ders ve paket bilgilerini görür; sağlık notlarını ve ölçümleri yalnızca kendi üyeleri için görür. Stüdyo ortağı olmayan bir diyetisyen çalışırsa, yalnızca kendisiyle olan randevularınızı, bu randevuların bağlı olduğu paketi, adınızı ve sağlık notlarınızı (yalnız okuma) görür; ölçümlerinizi görmez. Resepsiyon üyelerin ad ve iletişim bilgileri ile üye kayıtlarını ve ders ve paket bilgilerini görür; sağlık bilgilerinizi görmez. Eğitmenler, diyetisyen ve resepsiyon ödeme ve borç bilgilerinizi görmez. Müşteri olarak yalnızca kendi bilgilerinizi görürsünüz.</p>
+<p>Uygulama güncellemeleri (Expo / 650 Industries, Inc., ABD): Uygulamanın güncellemeleri Expo altyapısı üzerinden indirilir; bu sırada cihazınızın IP adresi ve uygulama/cihaz sürüm bilgisi teknik olarak işlenir.</p>
+<p>Stüdyo ekibi sizinle WhatsApp üzerinden bireysel olarak yazışabilir. Bu yazışmalarda adınız, telefon numaranız ve yazdıklarınız, WhatsApp’ı işleten Meta Platforms’un ABD dahil yurt dışındaki sunucularından geçer. WhatsApp’ı kullanmak zorunda değilsiniz; telefon, SMS ya da e-postayla da bize ulaşabilirsiniz. WhatsApp’tan sağlık bilginizi istemeyiz ve paylaşmayız. Ödeme hatırlatmaları uygulamadan otomatik gönderilmez; stüdyo ekibi bunları kendi telefonundan SMS ile gönderir.</p>
+<p>Uygulamayı yayımlayan ve teknik altyapısını işleten Wilusa Labs LLC (Wyoming, ABD), Stüdyo Eleven adına ve yalnız onun talimatıyla veri işleyen olarak çalışır. Wilusa Labs LLC verileri kendi amaçları için kullanmaz. Destek ve bakım için verilere ABD’den erişilebilir; bu bir yurt dışına aktarımdır.</p>
+<p>Supabase Pte. Ltd. (Singapur), Stüdyo Eleven adına veri işleyen olarak çalışan altyapı sağlayıcısıdır. Verilerin Avrupa Birliği’nde barındırılması bir yurt dışına aktarımdır.</p>
+<p>Geliştirme ve bakım araçları (yapay zekâ destekli araçlar dahil). Uygulamayı Stüdyo Eleven adına işleten Wilusa Labs LLC (veri işleyen, ABD), uygulamayı geliştirmek ve bakımını yapmak için yapay zekâ destekli araçlar (ör. Anthropic’in Claude’u, ABD) kullanır. Kişisel verilerinizi bu araçlara vermeyiz. Canlı veritabanındaki verilerinizi bu araçlarla okumayız. Veri koruma başvurularınızı Stüdyo Eleven’a iletebilirsiniz. Wilusa Labs’e gelen destek mesajlarını ve başvuruları yalnızca ekibimiz okur; başvurular stüdyoya iletilir. Telif bildirimleri de yalnızca ekibimiz tarafından ele alınır. Mağazada bıraktığınız yorumların yalnızca metni, puanı, tarihi ve dili, kullanıcı adınız ve cihaz bilginiz olmadan, uygulamayı iyileştirmek için bu araçlarla incelenebilir. Bir hatayı incelerken bu araçlara gösterdiğimiz teknik kayıtlardan IP adresi, e-posta adresi ve kullanıcı kimliği gibi kişisel verileri toplandıkları yerde temizleriz.</p>
+<p><strong>Saklama süresi</strong></p>
+<ul>
+  <li>Üyelik sürerken: Üyeliğiniz boyunca bilgilerinizi saklarız. Son paketinizin bitişinden, son ders ya da randevu kaydınızdan (iptal edilenler dahil) ya da son ödeme veya sağlık kaydınızdan (hangisi daha geçse) 3 ay sonra üyeliğiniz bitmiş sayılır.</li>
+  <li>Hiç paketiniz, dersiniz, grup dersi kaydınız ya da ödemeniz olmadıysa: Adınıza hiç paket, ders ya da randevu kaydı (iptal edilenler dahil), grup dersi kaydı ve ödeme yoksa, kaydınız oluşturulduktan ya da uygulamaya son girişinizden (hangisi daha geçse) 1 yıl sonra kendiliğinden silinir: giriş hesabınız silinir; kimlik, iletişim ve sağlık bilgileriniz kaldırılır ya da sizi tanımlayamayacağımız hâle getirilir. Kaydınıza bu süre içinde yeni bir onay ya da sağlık bilgisi girildiyse süre o tarihten başlar. “Kaydım kalsın” seçeneğini açtıysanız bu kural uygulanmaz. Bu durumda kaydınız, kaydınızın oluşturulduğu ya da uygulamaya son girdiğiniz tarihten (hangisi daha geçse) itibaren 5 yıl saklanır. Dilerseniz daha önce silinmesini isteyebilirsiniz.</li>
+  <li>Sağlık bilgileriniz: Sağlık notlarınız ve ölçümleriniz, üyeliğiniz bittikten en geç 6 ay sonra silinir. Sağlık verisi rızanızı geri aldığınızda ya da hesabınızı sildiğinizde hemen silinir. Sağlık verilerine erişim kayıtları en çok 2 yıl saklanır.</li>
+  <li>Kimlik ve iletişim bilgileriniz: Adınız, telefonunuz, e-posta adresiniz, doğum tarihiniz, cinsiyetiniz ve hakkınızdaki notlar üyeliğiniz bittikten 2 yıl sonra silinir ya da sizi tanımlayamayacağımız hâle getirilir. Ödeme, ders, paket ve randevu kayıtlarınız bu tarihten sonra yalnızca adsız kayıtlar olarak kalır.</li>
+  <li>“Kaydım kalsın” seçeneği: Bu isteğe bağlı seçeneği açtıysanız, adınız, iletişim bilgileriniz ile paket, ders ve ödeme geçmişiniz 2 yıl yerine üyeliğiniz bittikten sonra 5 yıl saklanır; gelir kaydındaki adınız da bu süre boyunca kalır. Sağlık bilgileriniz bu seçeneğe dahil değildir. Seçeneği istediğiniz an kapatabilirsiniz.</li>
+  <li>Hesabınızı uygulamadan silerseniz: Giriş hesabınız, e-posta adresiniz, telefonunuz, sağlık notlarınız ve ölçümleriniz hemen silinir ve “kaydım kalsın” seçeneği kapanır. Adınız, kaydınızdaki diğer bilgiler ve ödeme, ders, paket ve randevu kayıtlarınız stüdyoda kalır; adınız ve diğer kimlik bilgileriniz en geç üyeliğiniz bittikten 2 yıl sonra kaldırılır.</li>
+  <li>Kaydınızın tümüyle silinmesini stüdyodan isterseniz: Kimlik, iletişim ve sağlık bilgileriniz kaldırılır. Ödeme kaydınız varsa adınız yalnız gelir kaydında, en geç üyeliğiniz bittikten 2 yıl sonrasına kadar kalır.</li>
+  <li>Fotoğraf ve video paylaşımları: İzniniz sürdükçe yayında kalır. İzninizi geri alırsanız stüdyonun kendi hesaplarından 30 gün içinde kaldırılır. İzin kaydı, diğer rıza kayıtlarıyla aynı süre saklanır.</li>
+  <li>Rızanızın kaydı: Rızanızın zamanı ve hangi metin sürümüne verildiği, kimlik bilgilerinizle aynı süre saklanır; bu süre dolunca kimliğinizden ayrılarak adsız kayıtta kalır.</li>
+  <li>Ödemeleriniz için düzenlenen faturalar ve fişler uygulamada değil, stüdyonun muhasebe kayıtlarında, vergi mevzuatının öngördüğü süre boyunca saklanır.</li>
+</ul>
 
 <h2 id="hesap-silme">5. Hesap ve veri silme</h2>
 <div class="box">
 <p><strong>Ekip üyeleri:</strong> Uygulamada <em>Daha fazla › Hesabımı sil</em> ile giriş hesabınızı kalıcı olarak silebilirsiniz. E-posta ve telefonunuz silinir; geçmiş derslerdeki adınız stüdyonun kayıtlarında kalır. Stüdyonun tek yöneticisi ekipte kimse yokken hesabını silerse stüdyo ve tüm kayıtları da silinir.</p>
-<p><strong>Üyeler:</strong> Uygulamada <em>Profil › Hesabımı sil</em> ile giriş hesabınızı silebilirsiniz; bu durumda hesabınıza bağlı e-posta ve telefon bilgisi üye kaydınızdan silinir ve kaydınız pasife alınır. Üye kaydınızın, ölçümlerinizin, sağlık ve beslenme notlarınızın tamamen silinmesini ayrıca talep edebilirsiniz.</p>
-<p><strong>Üyeler ve uygulamaya erişemeyenler:</strong> Silme talebinizi <a href="mailto:studyonbir@gmail.com?subject=Veri%20silme%20talebi">studyonbir@gmail.com</a> adresine “Veri silme talebi” konusuyla, adınızı ve kayıtlı telefonunuzu yazarak iletin. Talepler en geç 30 gün içinde yanıtlanır; üye kaydı, ölçümleri, beslenme notları ve ders katılımları kalıcı olarak silinir (yasal olarak saklanması gereken mali kayıtlar hariç).</p>
+<p><strong>Üyeler:</strong> Uygulamada <em>Profil › Hesabımı sil</em> ile giriş hesabınızı silebilirsiniz. Giriş hesabınız, e-posta adresiniz, telefonunuz, sağlık notlarınız ve ölçümleriniz hemen silinir, “kaydım kalsın” seçeneği kapanır ve kaydınız pasife alınır. Adınız, kaydınızdaki diğer bilgiler ve ödeme, ders, paket ve randevu kayıtlarınız stüdyoda kalır; adınız ve diğer kimlik bilgileriniz en geç üyeliğiniz bittikten 2 yıl sonra kaldırılır (bkz. 4. bölüm). Üye kaydınızın tamamen silinmesini ayrıca talep edebilirsiniz.</p>
+<p><strong>Üyeler ve uygulamaya erişemeyenler:</strong> Silme talebinizi <a href="mailto:studyonbir@gmail.com?subject=Veri%20silme%20talebi">studyonbir@gmail.com</a> adresine “Veri silme talebi” konusuyla, adınızı ve kayıtlı telefonunuzu yazarak iletin. Talepler en geç 30 gün içinde yanıtlanır; kimlik, iletişim, sağlık ve ölçüm bilgileri kalıcı olarak silinir. Ödeme kaydınız varsa adınız yalnız gelir kaydında, en geç üyeliğiniz bittikten 2 yıl sonrasına kadar kalır.</p>
 </div>
 
 <h2>6. Haklarınız</h2>
@@ -77,7 +108,7 @@ E-posta: <a href="mailto:studyonbir@gmail.com">studyonbir@gmail.com</a></p>
 <h2>8. Değişiklikler</h2>
 <p>Bu politika güncellenirse yeni hâli bu sayfada, güncelleme tarihiyle yayımlanır.</p>
 <p><a href="../kosullar/">Kullanım Koşulları</a></p>
-<p class="muted">Değişiklik (13.12.2026): Google Cloud Translation alıcılardan çıkarıldı; çeviri özelliği kaldırıldı.</p>
+<footer class="lh-ft">Hazırlayan ve uygulamayı işleten: Wilusa Labs LLC · 30 N. Gould St., #71607, Sheridan, WY 82801, USA · wilusalabs.com · ali@wilusalabs.com<br>Veri sorumlusu: Melike Nazlı Ahı – Stüdyo Eleven · studyonbir@gmail.com</footer>
 </article>
 </main>
 </body>
